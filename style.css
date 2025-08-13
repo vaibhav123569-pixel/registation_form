@@ -1,0 +1,28 @@
+*{
+   margin: 0;
+   padding:0;
+   box-sizing: border-box;
+}
+
+.container {
+   width: 100%;
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: #afa79f;
+}
+
+
+form {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+form fieldset {
+   width: 90%;
+   padding: 20px;
+   border: 2px solid #000;
+   border-radius: 10px;
+   background-color: #fff;
+}

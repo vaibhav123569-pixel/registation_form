@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registration form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<!--
+<script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "pn_z7HyxIEVWkTQ_4",
+      });
+   })();
+</script>
+-->
+<body>
+    <div class="container">
+        <form  action="https://formsubmit.co/vaibhav12356@gmail.com " method="POST">
+                <fieldset>
+                    <legend style="font-size: 20px;">REGISTRATION FORM</legend>
+                Name: <input type="text" name="name" value="" placeholder="Enter Your Name Here" required=""><br><br>
+                <!-- autofocus="" in input to blink the curser. -->
+                Adress: <textarea name="adress" readonly="" disabled="" placeholder="Street,Lane,City,Pincode">Prabandh Nagar,IIM Road,LKO</textarea><br><br> 
+                Gender:
+                <input type="radio" value="m" name="gender"> Male
+                <input type="radio" value="f" name="gender" checked=""> Female
+                <input type="radio" value="o" name="gender"> Other
+                <br><br>
+                BRANCH:
+                <input type="checkbox" name="branch[]" checked="">CSE
+                <input type="checkbox" name="branch[]">AI
+                <input type="checkbox" name="branch[]">ML
+                <input type="checkbox" name="branch[]">IOT
+                <br><br>
+                year:
+                <select>
+                    <option>Please select your year</option>
+                        <option>2024</option>
+                        <option>2025</option>
+                        <option>2026</option> 
+                </select>
+                <br><br>
+                specialisation: <input type="text" name="name" value="" placeholder="Enter Your specialisation" required=""><br><br>
+                Email: <input type="email" name="email">
+                <br><br>
+                Password: <input type="password" name="password" maxlength="16">
+                <br><br>
+                Age: <input type="number" name="age" min="1" max="30">
+                <br><br>
+                Date Of Birth: <input type="date" name="date of birth"><br><br>
+                Course Offering:
+                <input type="checkbox" name="course offering[]" checked="">HTML
+                <input type="checkbox" name="course offering[]">CSS
+                <input type="checkbox" name="course offering[]">JAVA SCRIPT
+                <input type="checkbox" name="course offering[]">PYTHON
+                <input type="checkbox" name="course offering[]">C++
+                <br><br>
+
+                <input type="submit" onclick="emailSend()" value="Send">
+                <input type="reset" value="Reset">
+                </fieldset>
+            </form>
+    </div>
+    
+     
+    
+    
+</body>
+</html>
